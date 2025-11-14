@@ -1,0 +1,11 @@
+CREATE OR REPLACE PACKAGE PKG_DATA_VALIDATOR AS
+    -- Custom Exception Constants for specific error logging
+    E_NULL_FIRST_NAME CONSTANT NUMBER := -20001;
+    E_INVALID_JOIN_DATE CONSTANT NUMBER := -20002;
+    E_NULL_EMAIL CONSTANT NUMBER := -20003;
+    E_DUPLICATE_CUST_ID CONSTANT NUMBER := -20004;
+
+    -- Procedure to perform all validation checks and log errors
+    PROCEDURE PRC_VALIDATE_STAGING;
+END PKG_DATA_VALIDATOR;
+/
